@@ -1,0 +1,577 @@
+/* =================================
+   1. GENERAL SETTINGS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080812;
+    color: white;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* =================================
+   2. NAVIGATION BAR
+================================= */
+
+header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: #10101d;
+    border-bottom: 1px solid #302044;
+    gap: 20px;
+}
+
+header h2 {
+    color: #b56cff;
+    font-size: 26px;
+    white-space: nowrap;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+nav a {
+    color: #eeeeee;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #b56cff;
+}
+
+/* =================================
+   3. HOME PAGE
+================================= */
+
+.home {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 10%;
+    gap: 50px;
+}
+
+.home-content {
+    max-width: 580px;
+}
+
+.welcome {
+    color: #b56cff;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.home-content h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.home-content h1 span {
+    color: #b56cff;
+}
+
+.home-content h3 {
+    font-size: 24px;
+    color: #d8c4f5;
+    margin-bottom: 20px;
+}
+
+.home-content p {
+    color: #c5c5d5;
+    line-height: 1.8;
+}
+
+.home-image img {
+    width: 280px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 3px solid #a855f7;
+    box-shadow: 0 0 30px #8b5cf6;
+}
+
+/* =================================
+   4. BUTTONS
+================================= */
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 28px;
+    background: #9b5de5;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #b56cff;
+    box-shadow: 0 0 20px #8b5cf6;
+    transform: translateY(-3px);
+}
+
+/* =================================
+   5. COMMON PAGE DESIGN
+================================= */
+
+.page {
+    width: 100%;
+    max-width: 1100px;
+    min-height: 80vh;
+    margin: auto;
+    padding: 55px 35px;
+}
+
+.page h1 {
+    font-size: 38px;
+    margin-bottom: 25px;
+    color: white;
+}
+
+.page h1 span {
+    color: #b56cff;
+}
+
+.page h2 {
+    color: #b56cff;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.page h3 {
+    color: #d8c4f5;
+    margin: 12px 0;
+}
+
+.page p,
+.page li {
+    color: #ccccd8;
+    line-height: 1.8;
+}
+
+.page ul {
+    padding-left: 25px;
+}
+
+/* =================================
+   6. CONTENT CARDS
+================================= */
+
+.project-card,
+.biodata-card,
+.contact-card,
+.page-card,
+.resume-section,
+.biodata-section {
+    background: #151525;
+    padding: 25px;
+    margin: 22px 0;
+    border: 1px solid #7541a8;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.project-card:hover,
+.biodata-card:hover,
+.contact-card:hover,
+.page-card:hover {
+    border-color: #b56cff;
+    box-shadow: 0 0 18px rgba(181, 108, 255, 0.15);
+}
+
+/* =================================
+   7. RESUME PAGE
+================================= */
+
+.resume-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #10101d;
+    border: 1px solid #7541a8;
+    border-radius: 18px;
+}
+
+.resume-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    background: #151525;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #7541a8;
+    margin-bottom: 25px;
+}
+
+.resume-name h1 {
+    color: white;
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.resume-name h3 {
+    color: #b56cff;
+    margin-bottom: 10px;
+}
+
+.resume-name p {
+    color: #d0d0dc;
+}
+
+.resume-photo img {
+    width: 150px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 3px solid #a855f7;
+    box-shadow: 0 0 20px #8b5cf6;
+}
+
+.resume-section {
+    margin-bottom: 20px;
+}
+
+.resume-section h2 {
+    color: #b56cff;
+    border-bottom: 1px solid #7541a8;
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+}
+
+/* =================================
+   8. BIODATA PAGE
+================================= */
+
+.biodata-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #10101d;
+    border: 1px solid #7541a8;
+    border-radius: 18px;
+}
+
+.biodata-header {
+    text-align: center;
+    padding: 25px;
+    margin-bottom: 25px;
+    background: #151525;
+    border: 1px solid #7541a8;
+    border-radius: 15px;
+}
+
+.biodata-header h1 {
+    color: #b56cff;
+    margin-bottom: 10px;
+}
+
+.biodata-photo img {
+    width: 150px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 3px solid #a855f7;
+    box-shadow: 0 0 20px #8b5cf6;
+    margin-bottom: 15px;
+}
+
+.biodata-section h2 {
+    color: #b56cff;
+    border-bottom: 1px solid #7541a8;
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+}
+
+/* =================================
+   9. CONTACT FORM
+================================= */
+
+.contact-card input,
+.contact-card textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    background: #080812;
+    color: white;
+    border: 1px solid #7541a8;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+.contact-card input:focus,
+.contact-card textarea:focus {
+    outline: none;
+    border-color: #b56cff;
+    box-shadow: 0 0 10px rgba(181, 108, 255, 0.2);
+}
+
+.contact-card textarea {
+    resize: vertical;
+}
+
+.contact-card input[type="submit"],
+.contact-card input[type="reset"] {
+    width: auto;
+    padding: 12px 25px;
+    background: #9b5de5;
+    color: white;
+    cursor: pointer;
+    border: none;
+    margin-right: 10px;
+}
+
+.contact-card input[type="submit"]:hover,
+.contact-card input[type="reset"]:hover {
+    background: #b56cff;
+}
+
+#result {
+    color: #b56cff;
+    margin-top: 15px;
+}
+
+/* =================================
+   10. SOCIAL MEDIA LINKS
+================================= */
+
+.social-section {
+    text-align: center;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.social-links a {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #9b5de5;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: #b56cff;
+    box-shadow: 0 0 18px #8b5cf6;
+    transform: translateY(-3px);
+}
+
+/* =================================
+   11. FOOTER
+================================= */
+
+footer {
+    width: 100%;
+    padding: 22px;
+    text-align: center;
+    background: #10101d;
+    border-top: 1px solid #302044;
+    color: #bdbdc9;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+/* =================================
+   12. RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 900px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .home {
+        padding: 45px 6%;
+        gap: 35px;
+    }
+
+    .home-content h1 {
+        font-size: 40px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 20px 5%;
+    }
+
+    nav {
+        gap: 14px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+        justify-content: center;
+        padding: 45px 6%;
+    }
+
+    .home-content h1 {
+        font-size: 36px;
+    }
+
+    .home-content h3 {
+        font-size: 21px;
+    }
+
+    .home-image img {
+        width: 220px;
+        height: 270px;
+    }
+
+    .page {
+        padding: 35px 6%;
+    }
+
+    .page h1 {
+        font-size: 32px;
+    }
+
+    .resume-header {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .resume-container,
+    .biodata-container {
+        margin: 20px 12px;
+        padding: 18px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    header h2 {
+        font-size: 23px;
+    }
+
+    nav {
+        gap: 10px 15px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .home-content h1 {
+        font-size: 30px;
+    }
+
+    .home-content h3 {
+        font-size: 19px;
+    }
+
+    .page h1 {
+        font-size: 28px;
+    }
+
+    .project-card,
+    .biodata-card,
+    .contact-card,
+    .page-card {
+        padding: 18px;
+    }
+
+    .social-links {
+        flex-direction: column;
+    }
+
+    .social-links a {
+        width: 100%;
+    }
+
+    .resume-name h1 {
+        font-size: 28px;
+    }
+
+}
+
+/* =================================
+   13. PRINT RESUME
+================================= */
+
+@media print {
+
+    body {
+        background: white;
+        color: black;
+    }
+
+    header,
+    footer,
+    .print-button {
+        display: none;
+    }
+
+    .resume-container {
+        max-width: 100%;
+        margin: 0;
+        padding: 10px;
+        background: white;
+        border: none;
+    }
+
+    .resume-section,
+    .resume-header {
+        background: white;
+        color: black;
+        border: 1px solid #cccccc;
+        break-inside: avoid;
+    }
+
+    .resume-section p,
+    .resume-section li,
+    .resume-name p {
+        color: black;
+    }
+
+    .resume-section h2,
+    .resume-name h3 {
+        color: #7541a8;
+    }
+
+}

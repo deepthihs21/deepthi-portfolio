@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume | Deepthi H S</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .resume-container {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .resume-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 25px;
+            background: #151525;
+            padding: 30px;
+            border: 1px solid #7541a8;
+            border-radius: 15px;
+            margin-bottom: 25px;
+        }
+
+        .resume-name h1 {
+            font-size: 35px;
+            color: white;
+            margin-bottom: 12px;
+        }
+
+        .resume-name h3 {
+            color: #b56cff;
+            margin-bottom: 12px;
+        }
+
+        .resume-name p {
+            color: #d0d0dc;
+            line-height: 1.8;
+        }
+
+        .resume-photo img {
+            width: 150px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 3px solid #a855f7;
+            box-shadow: 0 0 20px #8b5cf6;
+        }
+
+        .resume-section {
+            background: #151525;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 15px;
+            border: 1px solid #7541a8;
+        }
+
+        .resume-section h2 {
+            color: #b56cff;
+            margin-bottom: 18px;
+            border-bottom: 1px solid #7541a8;
+            padding-bottom: 10px;
+        }
+
+        .resume-section p {
+            color: #d0d0dc;
+            line-height: 1.9;
+            margin-bottom: 8px;
+        }
+
+        .resume-section ul {
+            padding-left: 22px;
+            color: #d0d0dc;
+            line-height: 2;
+        }
+
+        .resume-section b {
+            color: white;
+        }
+
+        .resume-btn {
+            display: block;
+            margin: 30px auto;
+            padding: 13px 30px;
+            background: #9b5de5;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .resume-btn:hover {
+            background: #7541a8;
+        }
+
+        @media (max-width: 600px) {
+            .resume-header {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+
+            .resume-name h1 {
+                font-size: 28px;
+            }
+
+            .resume-photo img {
+                width: 135px;
+                height: 160px;
+            }
+
+            .resume-section {
+                padding: 20px;
+            }
+        }
+
+        @media print {
+            body {
+                background: white !important;
+                color: black !important;
+            }
+
+            header, .resume-btn, footer {
+                display: none !important;
+            }
+
+            .page {
+                padding: 10px !important;
+            }
+
+            .resume-header, .resume-section {
+                background: white !important;
+                border: 1px solid #999;
+                color: black !important;
+                break-inside: avoid;
+            }
+
+            .resume-name h1,
+            .resume-name h3,
+            .resume-section h2,
+            .resume-section p,
+            .resume-section li,
+            .resume-section b {
+                color: black !important;
+            }
+
+            .resume-photo img {
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<header>
+    <h2>My Portfolio</h2>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<!-- Resume -->
+<section class="page">
+
+    <div class="resume-container">
+
+        <!-- Profile -->
+        <div class="resume-header">
+
+            <div class="resume-name">
+                <h1>Deepthi H S</h1>
+
+                <h3>Computer Science and Engineering Student</h3>
+
+                <p>Rajeev Institute of Technology, Hassan</p>
+
+                <p>Email: deepthihs21@gmail.com</p>
+
+                <p>Location: Hassan, Karnataka</p>
+            </div>
+
+            <div class="resume-photo">
+                <img src="image.jpg.jpeg"
+                     alt="Deepthi H S">
+            </div>
+
+        </div>
+
+        <!-- Career Objective -->
+        <div class="resume-section">
+            <h2>Career Objective</h2>
+
+            <p>
+                To establish a successful career in the technology
+                industry by applying my technical knowledge,
+                developing innovative solutions and continuously
+                improving my professional skills. I aspire to
+                contribute to meaningful projects while growing
+                as a responsible professional.
+            </p>
+        </div>
+
+        <!-- Education -->
+        <div class="resume-section">
+            <h2>Educational Qualification</h2>
+
+            <p><b>Degree:</b> Bachelor of Engineering</p>
+
+            <p><b>Branch:</b> Computer Science and Engineering</p>
+
+            <p><b>College:</b> Rajeev Institute of Technology, Hassan</p>
+
+            <p><b>University:</b> Visvesvaraya Technological University</p>
+
+            <p><b>Status:</b> Currently Pursuing</p>
+        </div>
+
+        <!-- Technical Skills -->
+        <div class="resume-section">
+            <h2>Technical Skills</h2>
+
+            <ul>
+                <li>HTML - Web Page Development</li>
+                <li>CSS - Website Design and Styling</li>
+                <li>JavaScript - Interactive Web Development</li>
+                <li>jQuery - JavaScript Library</li>
+                <li>C Programming - Programming Fundamentals</li>
+                <li>Python - Programming Fundamentals</li>
+                <li>SQL - Database Fundamentals</li>
+            </ul>
+        </div>
+
+        <!-- Soft Skills -->
+        <div class="resume-section">
+            <h2>Soft Skills</h2>
+
+            <ul>
+                <li>Communication Skills</li>
+                <li>Teamwork and Collaboration</li>
+                <li>Problem Solving</li>
+                <li>Time Management</li>
+                <li>Adaptability</li>
+                <li>Quick Learning</li>
+                <li>Creative Thinking</li>
+            </ul>
+        </div>
+
+        <!-- Projects -->
+        <div class="resume-section">
+            <h2>Academic Projects</h2>
+
+            <p><b>1. Personal Portfolio Website</b></p>
+            <p>
+                Developed a responsive personal website to showcase
+                educational details, skills, projects and achievements
+                using HTML, CSS, JavaScript and jQuery.
+            </p>
+
+            <p><b>2. Online Student Registration Form</b></p>
+            <p>
+                Designed a student registration application
+                featuring input fields, form validation and
+                a confirmation page.
+            </p>
+
+            <p><b>3. Agriculture Price Prediction</b></p>
+            <p>
+                Explored a project concept focused on agricultural
+                market trends and crop price prediction.
+            </p>
+
+            <p><b>4. Multivariate Weather Forecasting</b></p>
+            <p>
+                Studied multiple weather parameters to understand
+                weather patterns and forecasting methods.
+            </p>
+        </div>
+
+        <!-- Areas of Interest -->
+        <div class="resume-section">
+            <h2>Areas of Interest</h2>
+
+            <ul>
+                <li>Web Development</li>
+                <li>Artificial Intelligence</li>
+                <li>Data Science</li>
+                <li>Software Engineering</li>
+                <li>Emerging Technologies</li>
+            </ul>
+        </div>
+
+        <!-- Strengths -->
+        <div class="resume-section">
+            <h2>Personal Strengths</h2>
+
+            <ul>
+                <li>Positive Attitude</li>
+                <li>Willingness to Learn</li>
+                <li>Self-Motivation</li>
+                <li>Responsible and Dedicated</li>
+                <li>Ability to Work in a Team</li>
+            </ul>
+        </div>
+
+        <!-- Achievements -->
+        <div class="resume-section">
+            <h2>Achievements and Certifications</h2>
+
+            <p>
+                Add your academic achievements, workshops,
+                technical events, hackathons and certificates here.
+            </p>
+
+            <p>• Add your certification details.</p>
+            <p>• Add your workshop participation.</p>
+            <p>• Add your academic achievements.</p>
+        </div>
+
+        <!-- Hobbies -->
+        <div class="resume-section">
+            <h2>Hobbies and Interests</h2>
+
+            <ul>
+                <li>Learning New Technologies</li>
+                <li>Exploring Creative Ideas</li>
+                <li>Reading</li>
+                <li>Developing Technical Skills</li>
+            </ul>
+        </div>
+
+        <!-- Declaration -->
+        <div class="resume-section">
+            <h2>Declaration</h2>
+
+            <p>
+                I hereby declare that the information provided
+                above is true and correct to the best of my
+                knowledge and belief.
+            </p>
+
+            <p><b>Name:</b> Deepthi H S</p>
+            <p><b>Place:</b> Hassan</p>
+            <p><b>Date:</b> ____________</p>
+        </div>
+
+        <button class="resume-btn" onclick="window.print()">
+            Print / Save Resume as PDF
+        </button>
+
+    </div>
+
+</section>
+
+<footer>
+    <h2>Deepthi H S</h2>
+    <p>Learning | Creating | Innovating</p>
+    <p>© 2026 My Personal Portfolio</p>
+</footer>
+
+</body>
+</html>
