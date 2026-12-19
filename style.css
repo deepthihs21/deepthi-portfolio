@@ -105,6 +105,8 @@ nav a:hover {
     line-height: 1.8;
 }
 
+/* Home Image */
+
 .home-image img {
     width: 280px;
     height: 350px;
@@ -205,7 +207,52 @@ nav a:hover {
 }
 
 /* =================================
-   7. RESUME PAGE
+   7. CLICKABLE GITHUB PROJECT CARDS
+================================= */
+
+.project-card-link {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    margin: 22px 0;
+}
+
+.project-card-link .project-card {
+    margin: 0;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.project-card-link:hover .project-card {
+    border-color: #b56cff;
+    box-shadow: 0 0 25px rgba(181, 108, 255, 0.3);
+    transform: translateY(-5px);
+}
+
+.project-card-link:focus-visible {
+    outline: 2px solid #b56cff;
+    outline-offset: 5px;
+    border-radius: 15px;
+}
+
+.project-card-link .project-card h2 {
+    color: #b56cff;
+}
+
+.github-label {
+    display: inline-block;
+    margin-top: 15px;
+    color: #d8c4f5;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.project-card-link:hover .github-label {
+    color: white;
+}
+
+/* =================================
+   8. RESUME PAGE
 ================================= */
 
 .resume-container {
@@ -265,7 +312,7 @@ nav a:hover {
 }
 
 /* =================================
-   8. BIODATA PAGE
+   9. BIODATA PAGE
 ================================= */
 
 .biodata-container {
@@ -309,7 +356,7 @@ nav a:hover {
 }
 
 /* =================================
-   9. CONTACT FORM
+   10. CONTACT FORM
 ================================= */
 
 .contact-card input,
@@ -358,7 +405,7 @@ nav a:hover {
 }
 
 /* =================================
-   10. SOCIAL MEDIA LINKS
+   11. SOCIAL MEDIA LINKS
 ================================= */
 
 .social-section {
@@ -390,7 +437,7 @@ nav a:hover {
 }
 
 /* =================================
-   11. FOOTER
+   12. FOOTER
 ================================= */
 
 footer {
@@ -407,7 +454,7 @@ footer p {
 }
 
 /* =================================
-   12. RESPONSIVE DESIGN
+   13. RESPONSIVE DESIGN
 ================================= */
 
 @media (max-width: 900px) {
@@ -425,7 +472,6 @@ footer p {
     .home-content h1 {
         font-size: 40px;
     }
-
 }
 
 @media (max-width: 768px) {
@@ -480,7 +526,6 @@ footer p {
         margin: 20px 12px;
         padding: 18px;
     }
-
 }
 
 @media (max-width: 480px) {
@@ -516,6 +561,10 @@ footer p {
         padding: 18px;
     }
 
+    .project-card-link .project-card {
+        padding: 18px;
+    }
+
     .social-links {
         flex-direction: column;
     }
@@ -527,11 +576,10 @@ footer p {
     .resume-name h1 {
         font-size: 28px;
     }
-
 }
 
 /* =================================
-   13. PRINT RESUME
+   14. PRINT RESUME
 ================================= */
 
 @media print {
@@ -573,5 +621,4 @@ footer p {
     .resume-name h3 {
         color: #7541a8;
     }
-
 }
